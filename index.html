@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jodeka Digital | Web, software and design</title>
+<meta name="description" content="Jodeka Digital builds websites, software, apps and brands.">
+<link rel="icon" href="logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700;800&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a href="#home" class="brand">JOD<b>Ɛ</b>KA <span>Digital</span></a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<section id="home" class="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div>
+    <h1>We build the digital side of your business</h1>
+    <p>Websites, software, mobile apps and branding from one team.</p>
+    <a class="btn" href="#contact">Message us on WhatsApp</a>
+    <a class="btn ghost" href="#services">See our services</a>
+  </div>
+  <div class="logo"><img src="logo.png" alt="Jodeka Digital logo"></div>
+</section>
+<section id="about">
+  <h2>About us</h2>
+  <p class="lead">Jodeka Digital is a technology company working in web development, design, technology and innovation. We help people and businesses turn ideas into products they can use, then support them after launch.</p>
+</section>
+<section id="services">
+  <h2>What we do</h2>
+  <p>Tap a service to read more, then ask us about it.</p>
+  <div id="list"></div>
+</section>
+<section id="contact">
+  <h2>Contact us</h2>
+  <p>Fill this in and WhatsApp opens with your message ready to send.</p>
+  <form id="form">
+    <label for="name">Your name</label><input id="name" required autocomplete="name">
+    <label for="service">Service</label><select id="service"></select>
+    <label for="msg">Message</label><textarea id="msg" rows="4" required></textarea>
+    <button class="btn" type="submit">Continue to WhatsApp</button>
+  </form>
+  <p><a href="https://wa.me/233537980955" target="_blank" rel="noopener">Or chat with us: +233 53 798 0955</a></p>
+</section>
+</main>
+<footer><p class="thanks">We Thank God</p><p>© <span id="year"></span> Jodeka Digital</p></footer>
+<a class="float" href="https://wa.me/233537980955" target="_blank" rel="noopener">WhatsApp us</a>
+<script src="script.js"></script>
+</body>
+</html>
